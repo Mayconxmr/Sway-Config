@@ -1,0 +1,81 @@
+configuration {
+	drun-display-format: "{name}";
+	font: "Hack Nerd font 11";
+	modi: "drun";
+	show-icons: false;
+}
+
+@theme "/dev/null"
+
+
+* {
+	bg: 	#000000aa;
+	bg-alt: #ffffff;
+	
+	fg: 	#b0b0b0aa;
+	fg-alt: #0a0b0c;
+	
+	background-color: transparent;
+	text-color: @fg;
+	
+	margin: 0;
+    	padding: 0;
+    	spacing: 0;
+}
+
+window {
+	background-color: @bg;	
+	text-color: @fg;
+	width: 345px;
+	height: 450px;
+	border: 2px;
+	border-color: #555555aa;
+}
+
+mainbox {
+    background-color: transparent;
+    children: [ inputbar, listview ];
+}
+
+inputbar {
+	background-color: transparent;
+	children: [entry];	
+	margin: 10px 0px 10px 0px;
+}
+
+entry {	
+	margin: 0 20px;	
+}
+
+listview {
+	background-color: transparent;
+    	columns: 1;
+    	lines: 12;
+	margin: 0px 5px;
+	scrollbar:           true;
+    	fixed-scrollbar:     true;
+	spacing:             4px;
+}
+
+element {
+	background-color: transparent;
+	padding: 5px 10px;
+}
+
+element selected {
+	background-color: @bg-alt;
+	text-color: @fg-alt;
+}
+
+
+element-text {
+	background-color: transparent;
+	text-color: inherit;	
+	vertical-align: 0.5;
+}
+
+scrollbar {
+    	handle-width: 7px;
+    	handle-color: #ffffff; 
+    	background-color: transparent; 
+}
